@@ -5,7 +5,7 @@ A lightweight system tray application that silently schedules and executes comma
 ## Upload to PYPI
 
 ```bash
-pip install --upgrade pkginfo twine packaging
+pip install --upgrade pkginfo twine packaging build
 
 cd src
 python -m build

@@ -8,12 +8,23 @@ A lightweight system tray application that silently schedules and executes comma
 
 To install the package from [PyPI](https://pypi.org/project/silent_task_runner/), follow the instructions below:
 
+### With pip
 
 ```bash
 pip install --upgrade silent_task_runner
 ```
 
 Execute `which silent-task-runner` to see where it was installed, probably in `/home/USERNAME/.local/bin/silent-task-runner`.
+
+### With pipx (recommended for desktop applications)
+
+```bash
+py -m pip install --user pipx
+py -m pipx ensurepath
+pipx install silent_task_runner
+```
+
+If you need to upgrade later: `pipx upgrade silent_task_runner`
 
 ### Using
 
@@ -22,6 +33,7 @@ To start, use the command below:
 ```bash
 silent-task-runner
 ```
+
 ## 2. More information
 
 If you want more information go to [doc](https://github.com/trucomanx/SilentTaskRunner/blob/main/doc) directory
